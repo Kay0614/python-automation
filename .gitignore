@@ -13,3 +13,6 @@ __pycache__/
 # OS / エディタ
 .DS_Store
 .vscode/
+
+# ログ
+logs/
